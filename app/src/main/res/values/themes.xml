@@ -1,5 +1,5 @@
 <resources>
-    <style name="Theme.MockLab" parent="android:Theme.Material.Light.NoActionBar">
+    <style name="Theme.Merlin" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:statusBarColor">#FFFFFF</item>
         <item name="android:navigationBarColor">#FFFFFF</item>
         <item name="android:windowLightStatusBar">true</item>
